@@ -4,7 +4,6 @@ title: Activities and Talks
 permalink: /activities/
 nav: true
 nav_order: 3
-_styles: ".post-header .post-title {\n  font-size: 0.875rem;\n}\narticle .about-section h2 {\n  font-size: 1rem;\n  font-weight: 400;\n}"
 ---
 
 <section class="about-section">
