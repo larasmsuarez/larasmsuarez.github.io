@@ -4,6 +4,7 @@ title: Activities and Talks
 permalink: /activities/
 nav: true
 nav_order: 3
+_styles: ".post-header .post-title {\n  font-size: 0.875rem;\n}\narticle .about-section h2 {\n  font-size: 1rem;\n  font-weight: 400;\n}"
 ---
 
 <section class="about-section">
@@ -14,6 +15,7 @@ nav_order: 3
 </section>
 
 {% if site.data.conferences and site.data.conferences.size > 0 %}
+
   <section class="about-section">
     <h2>Conferences</h2>
     {% include talks.liquid talks=site.data.conferences %}
