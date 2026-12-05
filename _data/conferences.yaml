@@ -11,6 +11,7 @@
   event: Modularity and quantum topology
   location: AIM, Pasadena, US
   role: Speaker
+  speaker: true
   event_url: https://aimath.org/workshops/modularquant/
 - date: July 10-17, 2026
   event: Algebraic Structures in Topology
@@ -22,6 +23,7 @@
   event_url: https://conferences.cirm-math.fr/3656.html
   location: CIRM, Marseille, France
   role: Invited speaker
+  speaker: true
   based_on: 2026 ArXiv preprint
   based_on_url: https://arxiv.org/abs/2512.23700
   slides: Talk slides
@@ -31,6 +33,7 @@
   event: String Data
   event_url: https://indico.global/event/14913/
   role: Invited speaker
+  speaker: true
   based_on: 2026 ArXiv preprint
   based_on_url: https://arxiv.org/abs/2512.23700
   slides: Talk slides

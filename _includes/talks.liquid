@@ -17,7 +17,11 @@
               {{ talk.location }}.
             {% endif %}
             {% if talk.role != blank %}
-              <em>{{ talk.role }}</em>.
+              {% if talk.speaker %}
+                <strong>{{ talk.role }}</strong>.
+              {% else %}
+                <em>{{ talk.role }}</em>.
+              {% endif %}
             {% endif %}
             {% if talk.based_on != blank %}
               <br>
