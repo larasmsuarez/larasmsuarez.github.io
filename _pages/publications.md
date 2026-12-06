@@ -8,8 +8,16 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
-<div class="publications">
+<section class="about-section">
+  <h2>In preparation</h2>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[status=inpreparation]* %}
+  </div>
+</section>
 
-{% bibliography %}
-
-</div>
+<section class="about-section">
+  <h2>Preprints</h2>
+  <div class="publications">
+    {% bibliography --query @*[status=preprint]* %}
+  </div>
+</section>
