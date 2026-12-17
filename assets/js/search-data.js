@@ -34,10 +34,12 @@ ninja.data = [{
             },},{id: "news-",
           title: '',
           description: "",
-          section: "News",},{id: "news-more-information-is-available-on-the-scott-russell-johnson-achievement-award-winners-page",
-          title: 'More information is available on the Scott Russell Johnson Achievement Award winners page....',
+          section: "News",},{id: "news-i-posted-a-preliminary-version-of-my-proof-that-nice-knots-are-fibered",
+          title: 'I posted a preliminary version of my proof that nice knots are fibered....',
           description: "",
-          section: "News",},{
+          section: "News",handler: () => {
+              window.location.href = "/news/nice_knots/";
+            },},{
         id: 'social-rss',
         title: 'RSS Feed',
         section: 'Socials',
