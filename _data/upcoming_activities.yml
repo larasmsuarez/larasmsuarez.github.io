@@ -1,3 +1,11 @@
+- date: January 26, 2027
+  time: 11:00 am
+  event: TBA
+  location: Oregon State University Algebra and Number Theory Seminar (Zoom)
+  role: Speaker
+  speaker: true
+  destination: seminar_talks
+  event_url: https://math.oregonstate.edu/mathematics-news-events/all-events/tba-2027-01-26
 - date: March 25-26, 2027
   event: Simons Collaboration on New Structures in Low-Dimensional Topology Annual Meeting
   location: New York, US
