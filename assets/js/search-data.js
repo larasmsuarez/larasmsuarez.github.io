@@ -34,6 +34,9 @@ ninja.data = [{
             },},{id: "news-",
           title: '',
           description: "",
+          section: "News",},{id: "news-more-information-is-available-on-the-scott-russell-johnson-achievement-award-winners-page",
+          title: 'More information is available on the Scott Russell Johnson Achievement Award winners page....',
+          description: "",
           section: "News",},{
         id: 'social-rss',
         title: 'RSS Feed',
