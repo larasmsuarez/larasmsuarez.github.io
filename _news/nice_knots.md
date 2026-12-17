@@ -2,10 +2,12 @@
 layout: post
 title: I posted a preliminary version of my proof that nice knots are fibered.
 date: 2026-12-17 00:00:00-0700
-inline: true
+inline: false
 related_posts: false
 ---
 
-![Scott Russell Johnson Achievement Award for Excellence in Graduate Studies]({{ '/assets/img/ExcellenceStudies26.jpg' | relative_url }}){: .img-fluid .rounded .float-right .ml-4 .mb-3 style="max-width: 320px;" }
+![Nice knots are fibered]
 
-More information is available on the [Scott Russell Johnson Achievement Award winners page](https://www.pma.caltech.edu/research-and-academics/mathematics/prizes-and-awards-in-mathematics/scott-russell-johnson-achievement-award-winners).
+I posted a preliminary version of my proof that nice knots are fibered, and that the colored Jones polynomials, together with the Alexander polynomial, read the enhanced Milnor number (aka Hopf invariant) of the knot. Similar results also hold for links.
+
+Check it out [here]({{ '/assets/pdf/Nice_knots_are_fibered.pdf' | relative_url }}).
