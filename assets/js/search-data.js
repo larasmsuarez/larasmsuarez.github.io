@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/activities/";
           },
+        },{id: "nav-other-materials",
+          title: "Other materials",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/other-materials/";
+          },
         },{id: "news-new-version-of-my-arxiv-paper-quantum-invariants-and-fiberedness",
           title: 'New version of my ArXiv paper Quantum Invariants and Fiberedness.',
           description: "",
